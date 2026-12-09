@@ -1,0 +1,429 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://www.semanticweb.org/anezka/ontologies/2026/11/untitled-ontology-3/"
+     xml:base="http://www.semanticweb.org/anezka/ontologies/2026/11/untitled-ontology-3/"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:cybersecurity-ontology="https://example.org/cybersecurity-ontology#">
+    <owl:Ontology rdf:about="https://example.org/cybersecurity-ontology"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- https://example.org/cybersecurity-ontology#chrani -->
+
+    <owl:ObjectProperty rdf:about="https://example.org/cybersecurity-ontology#chrani">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="https://example.org/cybersecurity-ontology#BezpecnostniOpatreni"/>
+        <rdfs:range rdf:resource="https://example.org/cybersecurity-ontology#Aktivum"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://example.org/cybersecurity-ontology#ciliNa -->
+
+    <owl:ObjectProperty rdf:about="https://example.org/cybersecurity-ontology#ciliNa">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="https://example.org/cybersecurity-ontology#Hrozba"/>
+        <rdfs:range rdf:resource="https://example.org/cybersecurity-ontology#Aktivum"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://example.org/cybersecurity-ontology#ovlivnuje -->
+
+    <owl:ObjectProperty rdf:about="https://example.org/cybersecurity-ontology#ovlivnuje">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="https://example.org/cybersecurity-ontology#Utok"/>
+        <rdfs:range rdf:resource="https://example.org/cybersecurity-ontology#Aktivum"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://example.org/cybersecurity-ontology#provadi -->
+
+    <owl:ObjectProperty rdf:about="https://example.org/cybersecurity-ontology#provadi">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="https://example.org/cybersecurity-ontology#Utocnik"/>
+        <rdfs:range rdf:resource="https://example.org/cybersecurity-ontology#Utok"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://example.org/cybersecurity-ontology#snizujeRiziko -->
+
+    <owl:ObjectProperty rdf:about="https://example.org/cybersecurity-ontology#snizujeRiziko">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="https://example.org/cybersecurity-ontology#BezpecnostniOpatreni"/>
+        <rdfs:range rdf:resource="https://example.org/cybersecurity-ontology#Riziko"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://example.org/cybersecurity-ontology#vedeK -->
+
+    <owl:ObjectProperty rdf:about="https://example.org/cybersecurity-ontology#vedeK">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="https://example.org/cybersecurity-ontology#BezpecnostniIncident"/>
+        <rdfs:range rdf:resource="https://example.org/cybersecurity-ontology#Riziko"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://example.org/cybersecurity-ontology#zneuziva -->
+
+    <owl:ObjectProperty rdf:about="https://example.org/cybersecurity-ontology#zneuziva">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="https://example.org/cybersecurity-ontology#Utok"/>
+        <rdfs:range rdf:resource="https://example.org/cybersecurity-ontology#Zranitelnost"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://example.org/cybersecurity-ontology#zpusobuje -->
+
+    <owl:ObjectProperty rdf:about="https://example.org/cybersecurity-ontology#zpusobuje">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="https://example.org/cybersecurity-ontology#Utok"/>
+        <rdfs:range rdf:resource="https://example.org/cybersecurity-ontology#BezpecnostniIncident"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://example.org/cybersecurity-ontology#zvysujeRiziko -->
+
+    <owl:ObjectProperty rdf:about="https://example.org/cybersecurity-ontology#zvysujeRiziko">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="https://example.org/cybersecurity-ontology#Zranitelnost"/>
+        <rdfs:range rdf:resource="https://example.org/cybersecurity-ontology#Riziko"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- https://example.org/cybersecurity-ontology#jeAktivni -->
+
+    <owl:DatatypeProperty rdf:about="https://example.org/cybersecurity-ontology#jeAktivni">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+        <rdfs:domain rdf:resource="https://example.org/cybersecurity-ontology#BezpecnostniOpatreni"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://example.org/cybersecurity-ontology#maPopis -->
+
+    <owl:DatatypeProperty rdf:about="https://example.org/cybersecurity-ontology#maPopis">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+        <rdfs:domain rdf:resource="https://example.org/cybersecurity-ontology#Aktivum"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://example.org/cybersecurity-ontology#maUrovenRizika -->
+
+    <owl:DatatypeProperty rdf:about="https://example.org/cybersecurity-ontology#maUrovenRizika">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+        <rdfs:domain rdf:resource="https://example.org/cybersecurity-ontology#Riziko"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://example.org/cybersecurity-ontology#maZavaznost -->
+
+    <owl:DatatypeProperty rdf:about="https://example.org/cybersecurity-ontology#maZavaznost">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+        <rdfs:domain rdf:resource="https://example.org/cybersecurity-ontology#BezpecnostniIncident"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- https://example.org/cybersecurity-ontology#Aktivum -->
+
+    <owl:Class rdf:about="https://example.org/cybersecurity-ontology#Aktivum"/>
+    
+
+
+    <!-- https://example.org/cybersecurity-ontology#BezpecnostniIncident -->
+
+    <owl:Class rdf:about="https://example.org/cybersecurity-ontology#BezpecnostniIncident"/>
+    
+
+
+    <!-- https://example.org/cybersecurity-ontology#BezpecnostniOpatreni -->
+
+    <owl:Class rdf:about="https://example.org/cybersecurity-ontology#BezpecnostniOpatreni"/>
+    
+
+
+    <!-- https://example.org/cybersecurity-ontology#DDoS -->
+
+    <owl:Class rdf:about="https://example.org/cybersecurity-ontology#DDoS">
+        <rdfs:subClassOf rdf:resource="https://example.org/cybersecurity-ontology#Hrozba"/>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/cybersecurity-ontology#Data -->
+
+    <owl:Class rdf:about="https://example.org/cybersecurity-ontology#Data">
+        <rdfs:subClassOf rdf:resource="https://example.org/cybersecurity-ontology#Aktivum"/>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/cybersecurity-ontology#DvoufaktoroveOvereni -->
+
+    <owl:Class rdf:about="https://example.org/cybersecurity-ontology#DvoufaktoroveOvereni">
+        <rdfs:subClassOf rdf:resource="https://example.org/cybersecurity-ontology#BezpecnostniOpatreni"/>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/cybersecurity-ontology#Firewall -->
+
+    <owl:Class rdf:about="https://example.org/cybersecurity-ontology#Firewall">
+        <rdfs:subClassOf rdf:resource="https://example.org/cybersecurity-ontology#BezpecnostniOpatreni"/>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/cybersecurity-ontology#Hardware -->
+
+    <owl:Class rdf:about="https://example.org/cybersecurity-ontology#Hardware">
+        <rdfs:subClassOf rdf:resource="https://example.org/cybersecurity-ontology#Aktivum"/>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/cybersecurity-ontology#Hrozba -->
+
+    <owl:Class rdf:about="https://example.org/cybersecurity-ontology#Hrozba"/>
+    
+
+
+    <!-- https://example.org/cybersecurity-ontology#Malware -->
+
+    <owl:Class rdf:about="https://example.org/cybersecurity-ontology#Malware">
+        <rdfs:subClassOf rdf:resource="https://example.org/cybersecurity-ontology#Hrozba"/>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/cybersecurity-ontology#NedostatecneBezpecnostniPovedomi -->
+
+    <owl:Class rdf:about="https://example.org/cybersecurity-ontology#NedostatecneBezpecnostniPovedomi">
+        <rdfs:subClassOf rdf:resource="https://example.org/cybersecurity-ontology#Zranitelnost"/>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/cybersecurity-ontology#Phishing -->
+
+    <owl:Class rdf:about="https://example.org/cybersecurity-ontology#Phishing">
+        <rdfs:subClassOf rdf:resource="https://example.org/cybersecurity-ontology#Hrozba"/>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/cybersecurity-ontology#Riziko -->
+
+    <owl:Class rdf:about="https://example.org/cybersecurity-ontology#Riziko"/>
+    
+
+
+    <!-- https://example.org/cybersecurity-ontology#SkoleniZamestnancu -->
+
+    <owl:Class rdf:about="https://example.org/cybersecurity-ontology#SkoleniZamestnancu">
+        <rdfs:subClassOf rdf:resource="https://example.org/cybersecurity-ontology#BezpecnostniOpatreni"/>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/cybersecurity-ontology#SlabeHeslo -->
+
+    <owl:Class rdf:about="https://example.org/cybersecurity-ontology#SlabeHeslo">
+        <rdfs:subClassOf rdf:resource="https://example.org/cybersecurity-ontology#Zranitelnost"/>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/cybersecurity-ontology#Software -->
+
+    <owl:Class rdf:about="https://example.org/cybersecurity-ontology#Software">
+        <rdfs:subClassOf rdf:resource="https://example.org/cybersecurity-ontology#Aktivum"/>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/cybersecurity-ontology#Utocnik -->
+
+    <owl:Class rdf:about="https://example.org/cybersecurity-ontology#Utocnik"/>
+    
+
+
+    <!-- https://example.org/cybersecurity-ontology#Utok -->
+
+    <owl:Class rdf:about="https://example.org/cybersecurity-ontology#Utok"/>
+    
+
+
+    <!-- https://example.org/cybersecurity-ontology#UzivatelskyUcet -->
+
+    <owl:Class rdf:about="https://example.org/cybersecurity-ontology#UzivatelskyUcet">
+        <rdfs:subClassOf rdf:resource="https://example.org/cybersecurity-ontology#Aktivum"/>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/cybersecurity-ontology#Zranitelnost -->
+
+    <owl:Class rdf:about="https://example.org/cybersecurity-ontology#Zranitelnost"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- https://example.org/cybersecurity-ontology#BezpecnostniSkoleni -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/cybersecurity-ontology#BezpecnostniSkoleni">
+        <rdf:type rdf:resource="https://example.org/cybersecurity-ontology#SkoleniZamestnancu"/>
+        <cybersecurity-ontology:snizujeRiziko rdf:resource="https://example.org/cybersecurity-ontology#UnikDat"/>
+        <cybersecurity-ontology:jeAktivni rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</cybersecurity-ontology:jeAktivni>
+        <cybersecurity-ontology:maPopis>Školení zaměstnanců zaměřené na rozpoznávání phishingových útoků a bezpečné chování na internetu</cybersecurity-ontology:maPopis>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/cybersecurity-ontology#FiremniEmailovyUcet -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/cybersecurity-ontology#FiremniEmailovyUcet">
+        <rdf:type rdf:resource="https://example.org/cybersecurity-ontology#UzivatelskyUcet"/>
+        <cybersecurity-ontology:maPopis>Firemní e-mailový účet zaměstnance</cybersecurity-ontology:maPopis>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/cybersecurity-ontology#KompromitaceEmailovehoUctu -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/cybersecurity-ontology#KompromitaceEmailovehoUctu">
+        <rdf:type rdf:resource="https://example.org/cybersecurity-ontology#BezpecnostniIncident"/>
+        <cybersecurity-ontology:vedeK rdf:resource="https://example.org/cybersecurity-ontology#UnikDat"/>
+        <cybersecurity-ontology:maPopis>Bezpečnostní incident spočívající v neoprávněném získání přístupu k firemnímu e-mailovému účtu</cybersecurity-ontology:maPopis>
+        <cybersecurity-ontology:maZavaznost rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">8</cybersecurity-ontology:maZavaznost>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/cybersecurity-ontology#MFA -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/cybersecurity-ontology#MFA">
+        <rdf:type rdf:resource="https://example.org/cybersecurity-ontology#DvoufaktoroveOvereni"/>
+        <cybersecurity-ontology:chrani rdf:resource="https://example.org/cybersecurity-ontology#FiremniEmailovyUcet"/>
+        <cybersecurity-ontology:snizujeRiziko rdf:resource="https://example.org/cybersecurity-ontology#UnikDat"/>
+        <cybersecurity-ontology:jeAktivni rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</cybersecurity-ontology:jeAktivni>
+        <cybersecurity-ontology:maPopis>Vícefaktorové ověřování, které zvyšuje bezpečnost přístupu k firemnímu e-mailovému účtu</cybersecurity-ontology:maPopis>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/cybersecurity-ontology#NizkeBezpecnostniPovedomi -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/cybersecurity-ontology#NizkeBezpecnostniPovedomi">
+        <rdf:type rdf:resource="https://example.org/cybersecurity-ontology#NedostatecneBezpecnostniPovedomi"/>
+        <cybersecurity-ontology:zvysujeRiziko rdf:resource="https://example.org/cybersecurity-ontology#UnikDat"/>
+        <cybersecurity-ontology:maPopis>Nedostatečné znalosti zaměstnance v oblasti rozpoznávání phishingových zpráv a podvodných odkazů</cybersecurity-ontology:maPopis>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/cybersecurity-ontology#PhishingovaHrozba -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/cybersecurity-ontology#PhishingovaHrozba">
+        <rdf:type rdf:resource="https://example.org/cybersecurity-ontology#Phishing"/>
+        <cybersecurity-ontology:ciliNa rdf:resource="https://example.org/cybersecurity-ontology#FiremniEmailovyUcet"/>
+        <cybersecurity-ontology:maPopis>Podvodná e-mailová zpráva, jejímž cílem je získat přihlašovací údaje uživatele</cybersecurity-ontology:maPopis>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/cybersecurity-ontology#PhishingovyUtok01 -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/cybersecurity-ontology#PhishingovyUtok01">
+        <rdf:type rdf:resource="https://example.org/cybersecurity-ontology#Utok"/>
+        <cybersecurity-ontology:ovlivnuje rdf:resource="https://example.org/cybersecurity-ontology#FiremniEmailovyUcet"/>
+        <cybersecurity-ontology:zneuziva rdf:resource="https://example.org/cybersecurity-ontology#NizkeBezpecnostniPovedomi"/>
+        <cybersecurity-ontology:zpusobuje rdf:resource="https://example.org/cybersecurity-ontology#KompromitaceEmailovehoUctu"/>
+        <cybersecurity-ontology:maPopis>Phishingový útok zaměřený na získání přihlašovacích údajů k firemnímu e-mailovému účtu</cybersecurity-ontology:maPopis>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/cybersecurity-ontology#UnikDat -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/cybersecurity-ontology#UnikDat">
+        <rdf:type rdf:resource="https://example.org/cybersecurity-ontology#Riziko"/>
+        <cybersecurity-ontology:maPopis>Riziko úniku citlivých firemních informací v důsledku kompromitace e-mailového účtu</cybersecurity-ontology:maPopis>
+        <cybersecurity-ontology:maUrovenRizika>Vysoké</cybersecurity-ontology:maUrovenRizika>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/cybersecurity-ontology#Utocnik01 -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/cybersecurity-ontology#Utocnik01">
+        <rdf:type rdf:resource="https://example.org/cybersecurity-ontology#Utocnik"/>
+        <cybersecurity-ontology:provadi rdf:resource="https://example.org/cybersecurity-ontology#PhishingovyUtok01"/>
+        <cybersecurity-ontology:maPopis>Neznámý útočník, který se pokouší získat neoprávněný přístup k firemnímu e-mailovému účtu</cybersecurity-ontology:maPopis>
+    </owl:NamedIndividual>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+
