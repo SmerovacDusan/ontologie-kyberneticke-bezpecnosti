@@ -103,6 +103,9 @@ Pro demonstraci fungování ontologie byl vytvořen modelový scénář phishing
 | SkoleniZamestnancu | BezpecnostniSkoleni |
 | BezpecnostniIncident | KompromitaceEmailovehoUctu |
 
+### Instance v programu Protégé
+![Ukázka instancí v programu Protégé](images/individuals.png)
+
 ### Průběh scénáře
 
 1. Útočník vytvoří a odešle podvodnou phishingovou zprávu.
